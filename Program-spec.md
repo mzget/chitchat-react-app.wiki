@@ -1,11 +1,15 @@
 ## Program spec
 
-### Account :  
+### Account.
  * Account (All member is an organization account)
  * View profile 
  * Chat
  * VOIP
  * Unlimited create private group. 
+
+### Team Admin Panel.
+ * [ ] Manage OrgChart
+ * [ ] Manage Team member
  
 ### Groups : 
   **Organization group.**
