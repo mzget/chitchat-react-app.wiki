@@ -46,18 +46,16 @@ Text encryption | - | -|-
 Limited size a secure file transfer | - | - | -
 Image         | / |-  | -
 Voice         | / |-  | - 
-Video | / |  |
-Text file | / |  |
-Link, URL | - | - | 
-Exception unsecure file format | - | - |
- 
-
- * [x] Sticker. 
- * [ ] Animated sticker. 
- * [ ] Audio sticker. 
- * [x] Save file to device. 
- * [x] Share location. 
- * [x] Message tracking list of user who read it.
+Video | / | - | - 
+Text file | / | - | - 
+Link, URL | - | - | -
+Exception unsecure file format | - | - | -
+Sticker | / | - | -
+Animated sticker | - | - | -
+Audio sticker | - | - | -
+Save file to device | / | - | -
+Share location | / | - | -
+Message reader tracking | / | - | -
  
 ### Secret Chat.
 * [ ] ไม่เก็บข้อมูล ลง persisted layer.
