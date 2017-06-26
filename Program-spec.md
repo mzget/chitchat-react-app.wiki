@@ -31,13 +31,12 @@ Head of department can create group from back-end | -          | -              
 Head of department can invite user and define job responsibility of user in project | -          | -                 | - 
 By front-end | -          | -                 | - 
 By back-end | -          | -                 | - 
- 
-  **Private group.** 
-  - [X] User can create 
-  - [X] User can edit member.
-  - [X] User can edit group detail.
-  - [X] Chat. 
-  - [ ] Wall. 
+**Private group.** | -     | -                | -
+User can create    | /     | -                | - 
+User can edit member| /    | -                | -
+User can edit group detail | /       | - | -
+Chat | / | - | - | 
+Wall | - | - | - | 
  
 ### Features : 
  
