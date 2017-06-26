@@ -23,7 +23,7 @@ Group admin can edit group detail | -          | -                 | -
 Chat | /          | -                 | -
 Wall | -          | -                 | -
 File transfer over organize node. Track by head or admin of organize node | -          | -                 | -
-**Project base group.**      |                  |                  |
+**Project base group.**      | xxx            | xxx               | xxx
 Admin create group from back-end | -          | -                 | - 
 Chat | -          | -                 | - 
 Wall | -          | -                 | - 
