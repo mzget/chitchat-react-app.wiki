@@ -16,7 +16,7 @@ Manage Team role | -          | -                 | -
  
 Groups |  web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
-**Organization group.**      |                  |                  |
+**Organization group.**      | xxx              | xxx              |
 Admin can create by org-chart  | -          | -                 | - 
 Group member edit by org-chart| -         | -                 | -
 Group admin can edit group detail | -          | -                 | -
@@ -31,7 +31,7 @@ Head of department can create group from back-end | -          | -              
 Head of department can invite user and define job responsibility of user in project | -          | -                 | - 
 By front-end | -          | -                 | - 
 By back-end | -          | -                 | - 
-**Private group.** | -     | -                | -
+**Private group.** | xxx   | xxx              | xxx
 User can create    | /     | -                | - 
 User can edit member| /    | -                | -
 User can edit group detail | /       | - | -
