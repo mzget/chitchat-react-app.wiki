@@ -39,16 +39,19 @@ Chat | / | - | - |
 Wall | - | - | - | 
  
 ### Features : 
+Features      | web   |         ios      | android
+------------ | ------------- | ---------------- | -------------------
+**Chat.**    | xxx | xxx | xxx   
+Text encryption | - | -|-
+Limited size a secure file transfer | - | - | -
+Image         | / |-  | -
+Voice         | / |-  | - 
+Video | / |  |
+Text file | / |  |
+Link, URL | - | - | 
+Exception unsecure file format | - | - |
  
- **Chat.** 
- * [ ] Text encryption. 
- * [ ] Limited size a secure file transfer. 
- * [x] Image. 
- * [x] Voice. 
- * [x] Video. 
- * [x] Simple text file. 
- * [ ] Link for cloud drive.
- * [ ] Exception unsecure file format. 
+
  * [x] Sticker. 
  * [ ] Animated sticker. 
  * [ ] Audio sticker. 
