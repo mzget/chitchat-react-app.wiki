@@ -10,6 +10,7 @@
 ### Team Admin Panel.
  * [ ] Manage OrgChart
  * [ ] Manage Team member
+ * [ ] Manage Team role
  
 ### Groups : 
   **Organization group.**
