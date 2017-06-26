@@ -67,28 +67,31 @@ Message reader tracking | / | - | -
 Secret Chat Room | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 ไม่เก็บข้อมูล ลง persisted layer   | - | - | - 
+***
 
+VOIP | web   |         ios      | android
+------------ | ------------- | ---------------- | -------------------
+**Voice call**   | - | - | - 
+One to one   | - | - | - 
+Conference   | - | - | - 
+**Video call**   | - | - | - 
+One to one   | - | - | - 
+Conference   | - | - | - 
+***
  
-### VOIP. 
- **Voice call** 
-* [ ] One to one. 
-* [ ] Conference.
+WALL         | web   |         ios      | android
+------------ | ------------- | ---------------- | -------------------
+Post   | - | - | - 
+Text   | - | - | - 
+Image   | - | - | - 
+Video   | - | - | - 
+Simple text file   | - | - | - 
+Comment  | - | - | - 
+Text   | - | - | - 
+Image   | - | - | - 
+Sticker   | - | - | - 
+Like  | - | - | - 
 
- **Video call**  
-* [ ] One to one 
-* [ ] Conference 
- 
-### Wall. 
-* [ ] Post. 
-* [ ] Text. 
-* [ ] Image. 
-* [ ] Video 
-* [ ] Simple text file. 
-* [ ] Comment. 
-* [ ] Text. 
-* [ ] Image. 
-* [ ] Sticker. 
-* [ ] Like. 
  
 ### Sticker shop. 
 * [ ] Company Sticker store. 
