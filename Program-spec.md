@@ -12,9 +12,9 @@ Unlimited create private group | / | - | -
 
 Team Admin Panel | web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
-Manage OrgChart   | /          | -                 | - 
-Manage Team member| /         | -                 | -
-Manage Team role  | /          | -                 | -
+Manage OrgChart   | /          | n/a                 | n/a 
+Manage Team member| /          | n/a                 | n/a 
+Manage Team role  | /          | n/a                 | n/a 
 ***
 
 Groups |  web         | ios                | android    
