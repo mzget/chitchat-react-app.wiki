@@ -16,7 +16,7 @@ Manage Team role | -          | -                 | -
  
 Groups |  web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
-**Organization group.**      | xxx              | xxx              |
+**Organization group.**      | xxx              | xxx              | xxx
 Admin can create by org-chart  | -          | -                 | - 
 Group member edit by org-chart| -         | -                 | -
 Group admin can edit group detail | -          | -                 | -
