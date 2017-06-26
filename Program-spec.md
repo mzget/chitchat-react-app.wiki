@@ -3,9 +3,9 @@
 Account      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 Account (All member is an organization account) | / | -|-
-View profile | / |- |-
-Chat         | / |  |
-VOIP         | / |  | 
+View profile | / |-  | -
+Chat         | / |-  | -
+VOIP         | - |-  | - 
 Unlimited create private group | / |  |
 
 Team Admin Panel | web         | ios                | android    
