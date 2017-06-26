@@ -24,11 +24,11 @@ Chat | /          | -                 | -
 Wall | -          | -                 | -
 File transfer over organize node. Track by head or admin of organize node | -          | -                 | -
 
- 
-  **Project base group.** 
-  - [ ] Admin create group from back-end. 
-  - [ ] Chat. 
-  - [ ] Wall. 
+**Project base group.**      |                  |                  |
+Admin create group from back-end | -          | -                 | - 
+Chat | -          | -                 | - 
+Wall | -          | -                 | - 
+
   - [ ] Head of department can create group from back-end. 
   - [ ] Head of department can invite user and define job responsibility of user in project. 
   - [ ] By front-end.  
