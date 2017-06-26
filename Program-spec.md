@@ -1,5 +1,13 @@
 ## Program spec
 
+Account      | web   |         ios      | android
+------------ | ------------- | ---------------- | -------------------
+Account (All member is an organization account) | / | -|-
+View profile | / |- |-
+Chat         | / |  |
+VOIP         | / |  | 
+Unlimited create private group | / |  |
+
 ### Account.
  * Account (All member is an organization account)
  * View profile 
