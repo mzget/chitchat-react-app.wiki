@@ -1,4 +1,5 @@
 ## Program spec
+***
 
 Account      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
@@ -7,13 +8,15 @@ View profile | / |-  | -
 Chat         | / |-  | -
 VOIP         | - |-  | - 
 Unlimited create private group | / | - | -
+***
 
 Team Admin Panel | web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
 Manage OrgChart  | /          | -                 | - 
 Manage Team member| /         | -                 | -
 Manage Team role | -          | -                 | -
- 
+***
+
 Groups |  web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
 **Organization group.**      | xxx              | xxx              | xxx
@@ -37,8 +40,11 @@ User can edit member| /    | -                | -
 User can edit group detail | /       | - | -
 Chat | / | - | - | 
 Wall | - | - | - | 
- 
+***
+
 ### Features : 
+***
+
 Features      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 **Chat.**    | xxx | xxx | xxx   
@@ -57,6 +63,7 @@ Save file to device | / | - | -
 Share location | / | - | -
 Message reader tracking | / | - | -
 *** 
+
 Secret Chat Room | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 ไม่เก็บข้อมูล ลง persisted layer   | - | - | - 
