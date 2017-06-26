@@ -14,14 +14,16 @@ Manage OrgChart  | /          | -                 | -
 Manage Team member| /         | -                 | -
 Manage Team role | -          | -                 | -
  
-### Groups : 
-  **Organization group.**
-  - [ ] Admin can create by org-chart.
-  - [ ] Group member edit by org-chart. 
-  - [ ] Group admin can edit group detail. 
-  - [x] Chat.
-  - [ ] Wall.
-  - [ ] File transfer over organize node. Track by head or admin of organize node
+Groups |  web         | ios                | android    
+-------------| ------------- | ---------------- | ------------------
+**Organization group.**      |                  |                  |
+Admin can create by org-chart  | -          | -                 | - 
+Group member edit by org-chart| -         | -                 | -
+Group admin can edit group detail | -          | -                 | -
+Chat | /          | -                 | -
+Wall | -          | -                 | -
+File transfer over organize node. Track by head or admin of organize node | -          | -                 | -
+
  
   **Project base group.** 
   - [ ] Admin create group from back-end. 
