@@ -8,17 +8,11 @@ Chat         | / |  |
 VOIP         | / |  | 
 Unlimited create private group | / |  |
 
-### Account.
- * Account (All member is an organization account)
- * View profile 
- * Chat
- * VOIP
- * Unlimited create private group. 
-
-### Team Admin Panel.
- * [ ] Manage OrgChart
- * [ ] Manage Team member
- * [ ] Manage Team role
+Team Admin Panel | web         | ios                | android    
+-------------| ------------- | ---------------- | ------------------
+Manage OrgChart  | /          | -                 | - 
+Manage Team member| /         | -                 | -
+Manage Team role | -          | -                 | -
  
 ### Groups : 
   **Organization group.**
