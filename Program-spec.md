@@ -6,7 +6,7 @@ Account (All member is an organization account) | / | -|-
 View profile | / |-  | -
 Chat         | / |-  | -
 VOIP         | - |-  | - 
-Unlimited create private group | / |  |
+Unlimited create private group | / | - | -
 
 Team Admin Panel | web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
@@ -56,9 +56,11 @@ Audio sticker | - | - | -
 Save file to device | / | - | -
 Share location | / | - | -
 Message reader tracking | / | - | -
- 
-### Secret Chat.
-* [ ] ไม่เก็บข้อมูล ลง persisted layer.
+*** 
+Secret Chat Room | web   |         ios      | android
+------------ | ------------- | ---------------- | -------------------
+ไม่เก็บข้อมูล ลง persisted layer   | - | - | - 
+
  
 ### VOIP. 
  **Voice call** 
