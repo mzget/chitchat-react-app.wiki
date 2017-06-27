@@ -50,17 +50,18 @@ Features      | web   |         ios      | android
 **Chat.**    | xxx | xxx | xxx   
 Text encryption | - | -|-
 Limited size a secure file transfer | - | - | -
+Text | / | - | - 
+Share location | / | - | -
 Image         | / |-  | -
 Voice         | / |-  | - 
-Video | / | - | - 
-Text file | / | - | - 
+Video | / | - | -  
+File | / | - | - 
 Link, URL | - | - | -
 Exception unsecure file format | - | - | -
 Sticker | / | - | -
 Animated sticker | - | - | -
 Audio sticker | - | - | -
 Save file to device | / | - | -
-Share location | / | - | -
 Message reader tracking | / | - | -
 *** 
 
