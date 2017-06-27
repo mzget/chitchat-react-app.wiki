@@ -53,10 +53,11 @@ Limited size a secure file transfer | - | - | -
 Text | / | - | - 
 Share location | / | - | -
 Image         | / |-  | -
-Voice         | / |-  | - 
-Video | / | - | -  
+Audio <mp3>   | / |-  | - 
+Video <mp4>   | / | - | -  
 File | / | - | - 
 Link, URL | - | - | -
+Voice Record  | - | - | -
 Exception unsecure file format | - | - | -
 Sticker | / | - | -
 Animated sticker | - | - | -
