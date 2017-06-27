@@ -48,7 +48,7 @@ Wall | - | - | - |
 Features      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 **Chat.**    | xxx | xxx | xxx   
-Text encryption | - | -|-
+Text encryption | / | -|-
 Limited size a secure file transfer | - | - | -
 Text | / | - | - 
 Share location | / | - | -
