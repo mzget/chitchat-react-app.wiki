@@ -1,17 +1,14 @@
 ## Program spec
-***
 
-Account      | web   |         ios      | android
------------- | ------------- | ---------------- | -------------------
+**Spec**   | web   |         ios      | android | 
+-------------| ---------------- | ------------------ | ------------
+**Account**      | ----- | ----- | -----
 Account (All member is an organization account) | / | -|-
 View profile | / |-  | -
 Chat         | / |-  | -
 VOIP         | - |-  | - 
 Unlimited create private group | / | - | -
-***
-
-Team Admin Panel | web         | ios                | android    
--------------| ------------- | ---------------- | ------------------
+**Team Admin Panel** | ----- | ----- | -----   
 Manage OrgChart   | /          | n/a                 | n/a 
 Manage Team member| /          | n/a                 | n/a 
 Manage Team role  | /          | n/a                 | n/a 
