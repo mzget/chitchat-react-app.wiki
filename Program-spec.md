@@ -37,6 +37,8 @@ User can edit member| /    | -                | -
 User can edit group detail | /       | - | -
 Chat | / | - | - | 
 Wall | - | - | - | 
+**Secret Chat Room** | ... | ... | ...
+ไม่เก็บข้อมูล ลง persisted layer | - | - | - 
 ***
 
 ### Features : 
@@ -62,11 +64,6 @@ Audio sticker | - | - | -
 Save file to device | / | - | -
 Message reader tracking | / | - | -
 *** 
-
-Secret Chat Room | web   |         ios      | android
------------- | ------------- | ---------------- | -------------------
-ไม่เก็บข้อมูล ลง persisted layer   | - | - | - 
-***
 
 VOIP | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
