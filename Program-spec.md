@@ -1,29 +1,29 @@
 ## Program spec
 
-**Spec**   | web   |         ios      | android | 
+**Accounts**   | web   |         ios      | android | 
 -------------| ---------------- | ------------------ | ------------
-**Account**      | ----- | ----- | -----
 Account (All member is an organization account) | / | -|-
 View profile | / |-  | -
 Chat         | / |-  | -
 VOIP         | - |-  | - 
 Unlimited create private group | / | - | -
-**Team Admin Panel** | ----- | ----- | -----   
+
+**Team Admin Panel** | web   |         ios      | android | 
+---|---|---|---
 Manage OrgChart   | /          | n/a                 | n/a 
 Manage Team member| /          | n/a                 | n/a 
 Manage Team role  | /          | n/a                 | n/a 
-***
 
 Groups |  web         | ios                | android    
 -------------| ------------- | ---------------- | ------------------
-**Organization group.**      | xxx              | xxx              | xxx
+**Organization group.**      | ...              | ...             | ...
 Admin can create by org-chart  | -          | -                 | - 
 Group member edit by org-chart| -         | -                 | -
 Group admin can edit group detail | -          | -                 | -
 Chat | /          | -                 | -
 Wall | -          | -                 | -
 File transfer over organize node. Track by head or admin of organize node | -          | -                 | -
-**Project base group.**      | xxx            | xxx               | xxx
+**Project base group.**      | ...            | ...               | ...
 Admin create group from back-end | -          | -                 | - 
 Chat | -          | -                 | - 
 Wall | -          | -                 | - 
@@ -31,7 +31,7 @@ Head of department can create group from back-end | -          | -              
 Head of department can invite user and define job responsibility of user in project | -          | -                 | - 
 By front-end | -          | -                 | - 
 By back-end | -          | -                 | - 
-**Private group.** | xxx   | xxx              | xxx
+**Private group.** | ...   | ...             | ...
 User can create    | /     | -                | - 
 User can edit member| /    | -                | -
 User can edit group detail | /       | - | -
