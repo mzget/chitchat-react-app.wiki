@@ -1,12 +1,16 @@
 ## Program spec
 
 **Accounts**   | web   |         ios      | android | 
--------------| ---------------- | ------------------ | ------------
+-------------  | ---------------- | ------------------ | ------------
 Account (All member is an organization account) | / | -|-
-View profile | / |-  | -
-Chat         | / |-  | -
-VOIP         | - |-  | - 
-Unlimited create private group | / | - | -
+View, Edit Profile | / | - | -
+SignUp       | / | - | -
+Signin       | / | - | - 
+Logout       | / | - | -
+Forgot Password | - | - | -
+Create Team  | / | - | - 
+Join Team    | / | - | -
+Find Team    | / | - | -
 
 **Team Admin Panel** | web   |         ios      | android | 
 ---|---|---|---
