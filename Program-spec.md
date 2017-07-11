@@ -92,6 +92,12 @@ Image   | - | - | -
 Sticker   | - | - | - 
 Like  | - | - | - 
 
+### Notification
+- [ ] local-notification
+- [ ] push-notification
+- [ ] web-notification
+- [ ] Email server
+- [ ] Push server
  
 ### Sticker shop. 
 * [ ] Company Sticker store. 
