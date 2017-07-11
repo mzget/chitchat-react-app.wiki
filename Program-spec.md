@@ -1,4 +1,5 @@
-## Program spec
+### Features : 
+***
 
 **Accounts**   | web   |         ios      | android | 
 -------------  | ---------------- | ------------------ | ------------
@@ -43,14 +44,10 @@ Chat | / | - | - |
 Wall | - | - | - | 
 **Secret Chat Room** | ... | ... | ...
 ไม่เก็บข้อมูล ลง persisted layer | - | - | - 
-***
 
-### Features : 
-***
 
-Features      | web   |         ios      | android
+Chat      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
-**Chat.**    | xxx | xxx | xxx   
 Text encryption | / | -|-
 Limited size a secure file transfer | - | - | -
 Text | / | - | - 
@@ -67,7 +64,6 @@ Animated sticker | - | - | -
 Audio sticker | - | - | -
 Save file to device | / | - | -
 Message reader tracking | / | - | -
-*** 
 
 VOIP | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
@@ -77,7 +73,6 @@ Conference   | - | - | -
 **Video call**   | - | - | - 
 One to one   | - | - | - 
 Conference   | - | - | - 
-***
  
 WALL         | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
