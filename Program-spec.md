@@ -71,7 +71,7 @@ VOIP | web   |         ios      | android
 One to one   | - | - | - 
 Conference   | - | - | - 
 **Video call**   | - | - | - 
-One to one   | - | - | - 
+One to one   | / | - | - 
 Conference   | - | - | - 
  
 WALL         | web   |         ios      | android
