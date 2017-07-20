@@ -2,7 +2,7 @@
 
 The reference implementation of react, redux, rxjs , typescript, stalk-js...
 
-Realtime powered by stalk realtime platform.
+Realtime powered by [stalk communication api](https://github.com/mzget/stalk-realtime-platform/wiki)
 
 * Demo #  https://chitchats.ga/
 * Demo # http://mzget.github.io/chitchat-react-app/
