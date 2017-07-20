@@ -7,8 +7,6 @@ Realtime powered by [stalk communication api](https://github.com/mzget/stalk-rea
 * Demo #  https://chitchats.ga/
 * Demo # http://mzget.github.io/chitchat-react-app/
 
-This project was bootstrapped with [Create React App](https://github.com/facebookincubator/create-react-app).
-
 ### Overviews
 
 * [Program spec.](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
