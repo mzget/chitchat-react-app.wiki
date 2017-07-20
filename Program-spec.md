@@ -56,7 +56,7 @@ Image         | / |-  | -
 Audio <mp3>   | / |-  | - 
 Video <mp4>   | / | - | -  
 File | / | - | - 
-Link, URL | - | - | -
+Link, URL with thumbnail | - | - | -
 Voice Record  | - | - | -
 Exception unsecure file format | - | - | -
 Sticker | / | - | -
