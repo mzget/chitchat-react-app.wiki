@@ -5,7 +5,7 @@
 * [ ] android
 
 ### Business Model
-* [ ]x 
+* [x] https://github.com/mzget/chitchat-react-app/wiki/business-models
 
 ### Backlogs
 * Please review [Program Spec](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
