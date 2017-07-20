@@ -6,6 +6,7 @@
 
 ### Backlogs
 * Please review [Program Spec](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
+* Or see [S-Talk roadmap](https://github.com/mzget/stalk-realtime-platform/wiki)
  
 ### (July 2017)
 * [ ] Desktop app support
