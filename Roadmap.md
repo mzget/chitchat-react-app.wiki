@@ -6,15 +6,19 @@
  
 ### (July 2017)
 * [ ] desktop app support
-* [ ] VOIP Call improvement for webapp
+* [ ] VOIP call improvement for webapp
 
 ### (August 2017)
-* first release of ios + andriod
+* first release of (ios, android)
   * [ ] register
   * [ ] login
   * [ ] logout
   * [ ] join team
   * [ ] create team
   * [ ] private chat
+* [ ] Email server <S-Talk>
+* [ ] Push notification server <S-Talk>
+* [ ] Web-notification (web, desktop)
+* [ ] Local-notification (ios, android)
+* [ ] Push-notification (ios, android)
 
-### (September 2017)
