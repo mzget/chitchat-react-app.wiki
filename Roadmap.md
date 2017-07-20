@@ -3,6 +3,9 @@
 * [ ] desktop
 * [ ] ios
 * [ ] android
+
+### Backlogs
+* Please review [Program Spec](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
  
 ### (July 2017)
 * [ ] desktop app support
@@ -24,7 +27,5 @@
 * [ ] Local-notification (ios, android)
 * [ ] Push-notification (ios, android)
 
-### Backlogs
-* Please review [Program Spec](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
 
 
