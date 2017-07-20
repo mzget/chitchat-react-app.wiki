@@ -13,12 +13,14 @@
   * [ ] register
   * [ ] login
   * [ ] logout
+  * [ ] find team
   * [ ] join team
   * [ ] create team
   * [ ] private chat
+* [ ] Support url, link thumbnail in chatbox (web)
 * [ ] Email server (S-Talk)
 * [ ] Push notification server (S-Talk)
-* [ ] Web-notification (web, desktop)
+* [ ] Web-notification (web)
 * [ ] Local-notification (ios, android)
 * [ ] Push-notification (ios, android)
 
