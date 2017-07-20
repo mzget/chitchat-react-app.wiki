@@ -9,9 +9,9 @@
  
 ### (July 2017)
 * [ ] Desktop app support
-* [x] 1-1 Video call demo.
+* [x] 1-1 Video call (demo).
 * [ ] VOIP call improvement (web)
- 
+* [ ] S-Talk marketing website (Demo) 
 
 ### (August 2017)
 * first release of (ios, android)
