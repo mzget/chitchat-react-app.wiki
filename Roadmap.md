@@ -8,8 +8,10 @@
 * Please review [Program Spec](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
  
 ### (July 2017)
-* [ ] desktop app support
-* [ ] VOIP call improvement for webapp
+* [ ] Desktop app support
+* [x] 1-1 Video call demo.
+* [ ] VOIP call improvement (web)
+ 
 
 ### (August 2017)
 * first release of (ios, android)
