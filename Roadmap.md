@@ -16,9 +16,13 @@
   * [ ] join team
   * [ ] create team
   * [ ] private chat
-* [ ] Email server <S-Talk>
-* [ ] Push notification server <S-Talk>
+* [ ] Email server (S-Talk)
+* [ ] Push notification server (S-Talk)
 * [ ] Web-notification (web, desktop)
 * [ ] Local-notification (ios, android)
 * [ ] Push-notification (ios, android)
+
+### Backlogs
+* Please review [Program Spec](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
+
 
