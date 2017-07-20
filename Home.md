@@ -1,6 +1,6 @@
 ### Welcome to the chitchat-react-app wiki!
 
-ChitChat react-app. The reference implementation of react, redux, rxjs , typescript, stalk-js... 
+The reference implementation of react, redux, rxjs , typescript, stalk-js...
 
 Realtime powered by stalk realtime platform.
 
