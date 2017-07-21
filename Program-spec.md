@@ -73,7 +73,10 @@ Conference   | - | - | -
 **Video call**   | - | - | - 
 One to one   | / | - | - 
 Conference   | - | - | - 
- 
+**Screen Sharing**   | - | - | - 
+One to one   | - | n/a | n/a 
+Conference   | - | n/a | n/a  
+
 WALL         | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 Post   | - | - | - 
