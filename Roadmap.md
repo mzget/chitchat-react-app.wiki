@@ -1,6 +1,6 @@
 ### Support Clients
 * [x] webapp
-* [ ] desktop
+* [x] desktop
 * [ ] ios
 * [ ] android
 
@@ -12,10 +12,11 @@
 * Or see [S-Talk roadmap](https://github.com/mzget/stalk-realtime-platform/wiki)
  
 ### (July 2017)
-* [ ] Desktop app support
+* [x] Desktop app support
 * [x] 1-1 Video call (demo).
 * [ ] VOIP call improvement (web)
 * [ ] S-Talk marketing website (Demo) 
+* [ ] Desktop-notification (Desktop)
 
 ### (August 2017)
 * first release of (ios, android)
@@ -32,6 +33,5 @@
 * [ ] Web-notification (web)
 * [ ] Local-notification (ios, android)
 * [ ] Push-notification (ios, android)
-
 
 
