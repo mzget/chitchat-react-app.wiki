@@ -12,6 +12,9 @@ Forgot Password | - | - | -
 Create Team  | / | - | - 
 Join Team    | / | - | -
 Find Team    | / | - | -
+Facebook login| - | - | -
+Line login | - | - | -
+Google login | - | - | -
 
 **Team Admin Panel** | web   |         ios      | android | 
 ---|---|---|---
