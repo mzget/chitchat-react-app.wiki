@@ -20,15 +20,15 @@
 
 ### (August 2017)
 * first release of (ios, android)
-  * [ ] register
-  * [ ] login
-  * [ ] logout
+  * [x] register
+  * [x] login
+  * [x] logout
   * [ ] FB
   * [ ] Line
   * [ ] Google
-  * [ ] find team
-  * [ ] join team
-  * [ ] create team
+  * [x] find team
+  * [x] join team
+  * [x] create team
   * [ ] private chat
 * [ ] Support url, link thumbnail in chatbox (web)
 * [ ] Email server (S-Talk)
