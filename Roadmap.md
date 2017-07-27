@@ -1,8 +1,8 @@
 ### Support Clients
 * [x] webapp
 * [x] desktop
-* [ ] ios
-* [ ] android
+* [x] ios
+* [x] android
 
 ### Business Model
 * [x] https://github.com/mzget/chitchat-react-app/wiki/business-models
