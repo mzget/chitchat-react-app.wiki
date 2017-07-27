@@ -23,6 +23,9 @@
   * [ ] register
   * [ ] login
   * [ ] logout
+  * [ ] FB
+  * [ ] Line
+  * [ ] Google
   * [ ] find team
   * [ ] join team
   * [ ] create team
