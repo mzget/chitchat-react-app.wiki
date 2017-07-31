@@ -16,7 +16,7 @@
 * [x] 1-1 Video call (demo).
 * [ ] VOIP call improvement (web)
 * [ ] S-Talk marketing website (Demo) 
-* [ ] Desktop-notification (Desktop)
+* [ ] Desktop-notification (Desktop) [#issues/4](https://github.com/mzget/chitchat-react-app/issues/4)
 
 ### (August 2017)
 * first release of (ios, android)
