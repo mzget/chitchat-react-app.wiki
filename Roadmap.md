@@ -30,6 +30,7 @@
   * [x] join team
   * [x] create team
   * [ ] private chat
+  * [ ] Private group.
 * [ ] Support url, link thumbnail in chatbox (web)
 * [ ] Email server (S-Talk)
 * [ ] Push notification server (S-Talk)
