@@ -12,7 +12,8 @@
 * Or see [S-Talk roadmap](https://github.com/mzget/stalk-realtime-platform/wiki)
  
 ### (July 2017)
-* [x] Desktop app support
+* [x] Desktop app support.
+* [x] Desktop auto launch.
 * [x] 1-1 Video call (demo).
 * [ ] VOIP call improvement (web)
 * [ ] S-Talk marketing website (Demo) 
