@@ -40,4 +40,8 @@
 * [ ] Push-notification (ios, android)
 
 ### (September 2017)
-
+* [ ] Reset password (Web)
+* [ ] FB login (Web)
+* [ ] Google login (Web)
+* [ ] Line login (Web)
+* [ ] Improve login api + Refresh token.
