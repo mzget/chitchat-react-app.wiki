@@ -52,7 +52,8 @@ Wall | - | - | - |
 Chat      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 Text encryption | / | -|-
-Limited size a secure file transfer | - | - | -
+Limited size file transfer | - | - | -
+Exception un-secure file transfer | - | - | -
 Text | / | - | - 
 Share location | / | - | -
 Image         | / |-  | -
@@ -61,7 +62,6 @@ Video <mp4>   | / | - | -
 File | / | - | - 
 Link, URL with thumbnail | - | - | -
 Voice Record  | - | - | -
-Exception unsecure file format | - | - | -
 Sticker | / | - | -
 Animated sticker | - | - | -
 Audio sticker | - | - | -
