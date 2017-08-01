@@ -94,11 +94,16 @@ Sticker   | - | - | -
 Like  | - | - | - 
 
 ### Notification
-- [ ] local-notification
-- [ ] push-notification
-- [ ] web-notification
+- [ ] Local-notification
+- [ ] Push-notification
+- [x] Web-notification
 - [ ] Email server
 - [ ] Push server
+
+### Desktop Features
+- [x] Auto-launch
+- [x] Desktop-notification
+- [ ] Notification badge **ต้องเปลี่ยนวิธี build**
  
 ### Sticker shop. 
 * [ ] Company Sticker store. 
