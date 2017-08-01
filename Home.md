@@ -6,8 +6,8 @@ Realtime powered by [stalk communication api](https://github.com/mzget/stalk-rea
 
 * Demo #  https://chitchats.ga/
 * Desktop
-   * [Mac](https://github.com/mzget/chitchat-react-app/wiki/releases/mac.zip)
-   * [Windows](https://github.com/mzget/chitchat-react-app/wiki/releases/win-unpacked.zip)
+   * [Mac 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/mac.zip)
+   * [Windows 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/win-unpacked.zip)
 
 ### Overviews
 
