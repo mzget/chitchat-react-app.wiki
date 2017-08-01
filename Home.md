@@ -16,3 +16,6 @@ Realtime powered by [stalk communication api](https://github.com/mzget/stalk-rea
 
 **Development progress report.** (No longer update)
 https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo928/edit?usp=sharing
+
+### ScreenShot
+![desktop-screenshot](https://github.com/mzget/chitchat-react-app/wiki/assets/ScreenShot-0.2.3.png)
