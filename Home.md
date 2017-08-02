@@ -14,11 +14,11 @@ Realtime powered by [stalk communication api](https://github.com/mzget/stalk-rea
 * [Program spec.](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
 * [Roadmap](https://github.com/mzget/chitchat-react-app/wiki/Roadmap)
 
+### Developer Wiki
+* [Data-Model](https://github.com/mzget/chitchat-react-app/wiki/Data-Models)
+
 **Development progress report.** (No longer update)
 https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo928/edit?usp=sharing
-
-### Developer Wiki
-
 
 ### ScreenShot
 ![desktop-screenshot](https://github.com/mzget/chitchat-react-app/wiki/assets/ScreenShot-0.2.3.png)
