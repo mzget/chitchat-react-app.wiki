@@ -35,9 +35,9 @@
 * [ ] Support url, link thumbnail in chatbox (web)
 * [ ] Email server (S-Talk)
 * [ ] Push notification server (S-Talk)
-* [ ] Web-notification (web)
+* [ ] Web-notification (web) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [ ] Local-notification (ios, android)
-* [ ] Push-notification (ios, android)
+* [ ] Push-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 
 ### (September 2017)
 * [ ] Reset password (Web)
