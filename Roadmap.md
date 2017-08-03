@@ -20,11 +20,11 @@
 * [ ] Desktop-notification (Desktop) [#issues/4](https://github.com/mzget/chitchat-react-app/issues/4)
 
 ### (August 2017)
-* first release of (ios, android)
+* First Demo (ios, android)
   * [x] register
   * [x] login
   * [x] logout
-  * [ ] FB
+  * [x] FB
   * [ ] Line
   * [ ] Google
   * [x] find team
