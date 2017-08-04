@@ -34,7 +34,7 @@
   * [ ] Private group.
 * [ ] Support url, link thumbnail in chatbox (web)
 * [ ] Email server (S-Talk)
-* [ ] Push notification server (S-Talk) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
+* [x] Push notification server (S-Talk) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [ ] Web-notification (web) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Local-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Push-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
