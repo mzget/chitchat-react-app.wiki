@@ -4,7 +4,7 @@ The reference implementation of react, redux, rxjs , typescript, stalk-js...
 
 Realtime powered by [stalk communication api](https://github.com/mzget/stalk-realtime-platform/wiki)
 
-* Demo #  https://chitchats.ga/
+* Demo #  https://chitchat-1ee07.firebaseapp.com
 * Desktop
    * [Mac 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/mac.zip)
    * [Windows 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/win-unpacked.zip)
