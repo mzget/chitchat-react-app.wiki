@@ -92,6 +92,8 @@ Text   | - | - | -
 Image   | - | - | - 
 Sticker   | - | - | - 
 Like  | - | - | - 
+Tag | - | - | - 
+Pin | - | - | - 
 
 ### Notification
 - [ ] Local-notification
