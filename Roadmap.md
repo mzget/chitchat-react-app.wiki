@@ -21,17 +21,17 @@
 
 ### (August 2017)
 * First Demo (ios, android)
-  * [x] register
-  * [x] login
-  * [x] logout
+  * [x] Register
+  * [x] Login
+  * [x] Logout
   * [x] FB
   * [ ] Line
   * [ ] Google
-  * [x] find team
-  * [x] join team
-  * [x] create team
-  * [ ] private chat
-  * [ ] Private group.
+  * [x] Find team
+  * [x] Join team
+  * [x] Create team
+  * [x] Private chat
+  * [x] Private group
 * [ ] Support url, link thumbnail in chatbox (web)
 * [ ] Email server (S-Talk)
 * [x] Push notification server (S-Talk) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
