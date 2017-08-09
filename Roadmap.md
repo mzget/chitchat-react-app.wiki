@@ -26,7 +26,7 @@
   * [x] Logout
   * [x] FB
   * [ ] Line
-  * [ ] Google
+  * [x] Google
   * [x] Find team
   * [x] Join team
   * [x] Create team
