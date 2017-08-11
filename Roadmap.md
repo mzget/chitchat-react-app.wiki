@@ -41,7 +41,7 @@
 
 ### (September 2017)
 * [ ] Reset password (Web)
-* [ ] FB login (Web)
+* [x] FB login (Web)
 * [ ] Google login (Web)
 * [ ] Line login (Web)
 * [ ] Improve login api + Refresh token.
