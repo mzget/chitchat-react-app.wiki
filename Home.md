@@ -1,11 +1,13 @@
 ### Welcome to the chitchat-react-app wiki!
 
-The reference implementation of react, redux, rxjs , typescript, stalk-js...
+The reference implementation of chitchat app.
+Build with react, redux, rxjs, s-talk, typescript.
 
 Realtime powered by [s-talk communication api](https://github.com/mzget/stalk-realtime-platform/wiki)
 
-* Demo #  https://chitchat-1ee07.firebaseapp.com
-* Demo #  https://chitchats.ga
+### App
+* Web #  https://chitchats.ga
+* Web-dev #  https://chitchat-1ee07.firebaseapp.com
 * Desktop
    * [Mac 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/mac.zip)
    * [Windows 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/win-unpacked.zip)
