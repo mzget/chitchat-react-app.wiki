@@ -1,7 +1,13 @@
 ### Getting Started...
 
 **Create Or Join Team**
-- ยูเซอร์ไหม่ จะต้องค้นหาหรือสร้างทีมขึ้นมาก่อน ยกตัวอย่างเช่นค้นหา ทีม "rfl"
+- ยูเซอร์ไหม่ จะต้องค้นหาหรือสร้างทีมขึ้นมาก่อน 
+- ค้นหา ทีม เช่น "rfl" 
 
 ![CreateOrFindTeam](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/CreateOrFindTeam.png)
 ![JoinTeam](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/JoinTeam.png)
+
+**Team**
+- หน้าจอแสดงทีมทั้งหมดของยูเซอร์
+ 
+![Team](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Team.png)
