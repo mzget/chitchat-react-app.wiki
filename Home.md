@@ -16,6 +16,8 @@ This project has develop and maintained by AhooStudio.co.th.
    * [Windows 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/win-unpacked.zip)
 * Android
    * [chitchat-release-v0.0.1](https://github.com/mzget/chitchat-react-app/wiki/releases/chitchat-release-v0.0.1.zip)
+* iOS
+  * Please contact developer to get invitation.
 
 ### Overviews
 
