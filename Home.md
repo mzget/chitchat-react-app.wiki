@@ -17,13 +17,14 @@ This project has develop and maintained by AhooStudio.co.th.
    * [chitchat-release-v0.0.1](https://github.com/mzget/chitchat-react-app/wiki/releases/chitchat-release-v0.0.1.zip)
 * iOS
   * Please contact developer to get invitation.
-### Beta channel
-* Web-dev #  https://chitchat-1ee07.firebaseapp.com
+* Beta channel
+    * Web-dev #  https://chitchat-1ee07.firebaseapp.com
 
 ### Overviews
 
 * [Program spec.](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
 * [Roadmap](https://github.com/mzget/chitchat-react-app/wiki/Roadmap)
+* [Guides]
 
 ### Developer Wiki
 * [Data-Model](https://github.com/mzget/chitchat-react-app/wiki/Data-Models)
