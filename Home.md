@@ -24,7 +24,7 @@ This project has develop and maintained by AhooStudio.co.th.
 
 * [Program spec.](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
 * [Roadmap](https://github.com/mzget/chitchat-react-app/wiki/Roadmap)
-* [Guides] (https://github.com/mzget/chitchat-react-app/wiki/Guides)
+* [Guides](https://github.com/mzget/chitchat-react-app/wiki/Guides)
 
 ### Developer Wiki
 * [Data-Model](https://github.com/mzget/chitchat-react-app/wiki/Data-Models)
