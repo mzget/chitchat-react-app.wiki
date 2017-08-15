@@ -6,7 +6,8 @@ Build with react, redux, rxjs, s-talk, typescript.
 Realtime powered by [s-talk communication api](https://github.com/mzget/stalk-realtime-platform/wiki)
 
 This project has develop and maintained by AhooStudio.co.th.
- **Copyright (c)2017 AhooStudio.co.th**
+
+Copyright (c)2017 AhooStudio.co.th
 
 ### App
 * Web #  https://chitchats.ga
