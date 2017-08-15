@@ -11,3 +11,8 @@
 - หน้าจอแสดงทีมทั้งหมดของยูเซอร์
  
 ![Team](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Team.png)
+
+**WorkSpace**
+- หน้าจอ workspace ของทีม
+ 
+![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/WorkSpace.png)
