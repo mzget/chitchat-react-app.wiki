@@ -23,3 +23,8 @@
 - Private-Groups คือ กลุ่มที่ ยูเซอร์ สร้างขึ้นเองได้
  
 ![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Groups-Panel.png)
+
+**ChatLogs**
+- แถบแสดงรายการแชทล่าสุด
+ 
+![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/ChatLogs.png)
