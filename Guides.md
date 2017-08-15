@@ -16,3 +16,9 @@
 - หน้าจอ workspace ของทีม
  
 ![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/WorkSpace.png)
+
+**Groups-Panel**
+- กรุ๊ปลิสต์ ของยูเซอร์ 
+- Org-Groups คือ 
+ 
+![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/WorkSpace.png)
