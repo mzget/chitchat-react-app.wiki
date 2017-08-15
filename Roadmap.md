@@ -37,7 +37,7 @@
 * [x] Web-notification, Web-Push  (web) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Local-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Push-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
-* [x] Mobile video call (Demo)
+* [ ] Video, Voice call demo (iOS, android)
 
 ### (September 2017)
 * [ ] Reset password (Web)
