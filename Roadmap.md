@@ -25,7 +25,6 @@
   * [x] Login
   * [x] Logout
   * [x] FB
-  * [ ] Line
   * [x] Google
   * [x] Find team
   * [x] Join team
@@ -38,10 +37,10 @@
 * [x] Web-notification, Web-Push  (web) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Local-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Push-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
+* [x] Mobile video call (Demo)
 
 ### (September 2017)
 * [ ] Reset password (Web)
 * [x] FB login (Web)
 * [ ] Google login (Web)
-* [ ] Line login (Web)
 * [ ] Improve login api + Refresh token.
