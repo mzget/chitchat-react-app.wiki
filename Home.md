@@ -10,7 +10,6 @@ This project has develop and maintained by AhooStudio.co.th.
 
 ### App
 * Web #  https://chitchats.ga
-* Web-dev #  https://chitchat-1ee07.firebaseapp.com
 * Desktop
    * [Mac 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/mac.zip)
    * [Windows 0.2.3](https://github.com/mzget/chitchat-react-app/wiki/releases/win-unpacked.zip)
@@ -18,6 +17,8 @@ This project has develop and maintained by AhooStudio.co.th.
    * [chitchat-release-v0.0.1](https://github.com/mzget/chitchat-react-app/wiki/releases/chitchat-release-v0.0.1.zip)
 * iOS
   * Please contact developer to get invitation.
+### Beta channel
+* Web-dev #  https://chitchat-1ee07.firebaseapp.com
 
 ### Overviews
 
