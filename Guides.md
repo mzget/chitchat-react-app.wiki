@@ -28,3 +28,9 @@
 - แถบแสดงรายการแชทล่าสุด
  
 ![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/ChatLogs.png)
+
+**Menu and Contacts**
+- แถบแสดงรายการยูเซอร์ทั้งหมดในทีม
+- Menu Options
+ 
+![Menu](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Menu.png)
