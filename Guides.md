@@ -21,4 +21,4 @@
 - กรุ๊ปลิสต์ ของยูเซอร์ 
 - Org-Groups คือ 
  
-![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/WorkSpace.png)
+![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Groups-Panel.png)
