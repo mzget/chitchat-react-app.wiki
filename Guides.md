@@ -34,3 +34,11 @@
 - Menu Options
  
 ![Menu](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Menu.png)
+
+**Admin-Panel**
+- แอดมิน พาเนล
+ - เมนูสร้างกลุ่มสำหรับ user
+ - เมนูสร้าง org-group สำหรับ admin
+ - เมนูอื่นๆ สำหรับดูข้อมูล ยูเซอร์
+ 
+![Menu](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Admin-Panel.png)
