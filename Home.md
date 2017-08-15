@@ -28,7 +28,7 @@ This project has develop and maintained by AhooStudio.co.th.
 ### Developer Wiki
 * [Data-Model](https://github.com/mzget/chitchat-react-app/wiki/Data-Models)
 
-**Development progress report.** (No longer update)
+Development progress report. **(No longer update)**
 https://docs.google.com/spreadsheets/d/1cKck_IQMz2-jq2LVmvrZju8cIgTNElibX8PjVdPo928/edit?usp=sharing
 
 ### ScreenShot
