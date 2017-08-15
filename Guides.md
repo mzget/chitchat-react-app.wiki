@@ -27,6 +27,12 @@
  
 ![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/ChatLogs.png)
 
+**GroupChat**
+- ห้องแชท
+- สมาชิคกลุ่ม และ รายละเอียดกลุ่ม 
+ 
+![GroupChat](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/GroupChat.png)
+
 **Menu and Contacts**
 - แถบแสดงรายการยูเซอร์ทั้งหมดในทีม
 - Menu Options
