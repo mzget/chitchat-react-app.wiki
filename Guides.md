@@ -19,6 +19,7 @@
 
 **Groups-Panel**
 - กรุ๊ปลิสต์ ของยูเซอร์ 
-- Org-Groups คือ 
+- Org-Groups คือ กลุ่มที่ผูก ยูเซอร์เข้ากับ ทีม หรือ แผนกต่างๆของทีม ยูเซอร์ไม่สามารถสร้างเองได้
+- Private-Groups คือ กลุ่มที่ ยูเซอร์ สร้างขึ้นเองได้
  
 ![WorkSpace](https://github.com/mzget/chitchat-react-app/wiki/assets/guides/Groups-Panel.png)
