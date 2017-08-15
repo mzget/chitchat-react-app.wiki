@@ -21,13 +21,13 @@ Copyright (c)2017 AhooStudio.co.th
 * Beta channel
     * Web-dev #  https://chitchat-1ee07.firebaseapp.com
 
-### Overviews
-
-* [Program spec.](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
-* [Roadmap](https://github.com/mzget/chitchat-react-app/wiki/Roadmap)
+### Gettings Start
 * [Guides](https://github.com/mzget/chitchat-react-app/wiki/Guides)
 
 ### Developer Wiki
+* [Program spec.](https://github.com/mzget/chitchat-react-app/wiki/Program-spec)
+* [Roadmap](https://github.com/mzget/chitchat-react-app/wiki/Roadmap)
+
 * [Data-Model](https://github.com/mzget/chitchat-react-app/wiki/Data-Models)
 
 Development progress report. **(No longer update)**
