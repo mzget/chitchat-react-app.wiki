@@ -39,8 +39,9 @@
 * [x] Web-notification, Web-Push  (web) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Local-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Push-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
-* [ ] Video, Voice call demo (iOS, android)
+* [ ] Mobile Video, Voice call demo.
 * [ ] Mobile Pause s-talk socket.
+* [ ] Mobile s-talk socket connection handler.
 * [ ] Mobile Wall.
 
 
