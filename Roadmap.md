@@ -16,6 +16,8 @@
 * [x] Desktop auto launch.
 * [x] 1-1 Video call (demo).
 * [ ] VOIP call improvement (web)
+   * [ ] กรณีไม่มี Media.
+   * [ ] Optinals.
 * [ ] S-Talk marketing website (Demo) 
 * [ ] Desktop-notification (Desktop) [#issues/4](https://github.com/mzget/chitchat-react-app/issues/4)
 
@@ -38,6 +40,9 @@
 * [x] Local-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [x] Push-notification (ios, android) [#/issues/5](https://github.com/mzget/chitchat-react-app/issues/5)
 * [ ] Video, Voice call demo (iOS, android)
+* [ ] Mobile Pause s-talk socket.
+* [ ] Mobile Wall.
+
 
 ### (September 2017)
 * [ ] Reset password (Web)
