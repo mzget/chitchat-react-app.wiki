@@ -18,6 +18,7 @@
 * [x] VOIP call improvement (web)
    * [x] กรณีไม่มี Media.
    * [x] Optionals.
+   * [ ] Pause, Resume media.
 * [ ] S-Talk marketing website (Demo) 
 * [ ] Desktop-notification (Desktop) [#issues/4](https://github.com/mzget/chitchat-react-app/issues/4)
 
