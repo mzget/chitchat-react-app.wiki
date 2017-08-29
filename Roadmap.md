@@ -15,9 +15,9 @@
 * [x] Desktop app support.
 * [x] Desktop auto launch.
 * [x] 1-1 Video call (demo).
-* [ ] VOIP call improvement (web)
-   * [ ] กรณีไม่มี Media.
-   * [ ] Optinals.
+* [x] VOIP call improvement (web)
+   * [x] กรณีไม่มี Media.
+   * [x] Optionals.
 * [ ] S-Talk marketing website (Demo) 
 * [ ] Desktop-notification (Desktop) [#issues/4](https://github.com/mzget/chitchat-react-app/issues/4)
 
