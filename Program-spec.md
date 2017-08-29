@@ -4,17 +4,17 @@
 **Accounts**   | web   |         ios      | android | 
 -------------  | ---------------- | ------------------ | ------------
 Account (All member is an organization account) | / | -|-
-View, Edit Profile | / | - | -
-SignUp       | / | - | -
-Signin       | / | - | - 
-Logout       | / | - | -
+View, Edit Profile | / | / | /
+SignUp       | / | / | /
+Signin       | / | / | / 
+Logout       | / | / | /
 Forgot Password | - | - | -
-Create Team  | / | - | - 
-Join Team    | / | - | -
-Find Team    | / | - | -
-Facebook login| - | - | -
+Create Team  | / | / | / 
+Join Team    | / | / | /
+Find Team    | / | / | /
+Facebook login| / | / | /
 Line login | - | - | -
-Google login | - | - | -
+Google login | - | / | /
 
 **Team Admin Panel** | web   |         ios      | android | 
 ---|---|---|---
@@ -51,27 +51,27 @@ Wall | - | - | - |
 
 Chat      | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
-Text encryption | / | -|-
+Text encryption | / | / | /
 Limited size file transfer | - | - | -
 Exception un-secure file transfer | - | - | -
-Text | / | - | - 
-Share location | / | - | -
-Image         | / |-  | -
+Text | / | / | / 
+Share location | / | / | /
+Image         | / | / | /
 Audio <mp3>   | / |-  | - 
 Video <mp4>   | / | - | -  
 File | / | - | - 
 Link, URL with thumbnail | - | - | -
 Voice Record  | - | - | -
-Sticker | / | - | -
+Sticker | / | / | /
 Animated sticker | - | - | -
 Audio sticker | - | - | -
 Save file to device | / | - | -
-Message reader tracking | / | - | -
+Message reader tracking | / | / | /
 
 VOIP | web   |         ios      | android
 ------------ | ------------- | ---------------- | -------------------
 **Voice call**   | - | - | - 
-One to one   | - | - | - 
+One to one   | / | - | - 
 Conference   | - | - | - 
 **Video call**   | - | - | - 
 One to one   | / | - | - 
@@ -96,11 +96,11 @@ Tag | - | - | -
 Pin | - | - | - 
 
 ### Notification
-- [ ] Local-notification
-- [ ] Push-notification
+- [x] Local-notification
+- [x] Push-notification
 - [x] Web-notification
 - [ ] Email server
-- [ ] Push server
+- [x] Push server
 
 ### Desktop Features
 - [x] Auto-launch
